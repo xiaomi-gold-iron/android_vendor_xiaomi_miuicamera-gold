@@ -430,3 +430,156 @@ cc_prebuilt_library_shared {
     system_ext_specific: true,
     prefer: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.capbokeh",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.capbokeh.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.ldc",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.ldc.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.memcpy",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.memcpy.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.mibokeh",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.mibokeh.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.morphohdr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.morphohdr.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.skinbeautifier",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.skinbeautifier.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.superlowlight",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.superlowlight.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.swflip",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.swflip.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libwa_dof",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/libwa_dof.so"],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+}

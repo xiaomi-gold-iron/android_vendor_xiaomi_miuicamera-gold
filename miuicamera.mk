@@ -36,7 +36,16 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.isphal-V1-ndk.miuicamera \
     vendor.mediatek.hardware.camera.isphal@1.0.miuicamera \
     vendor.xiaomi.hardware.misys@1.0.miuicamera \
-    vendor.xiaomi.hardware.misys@3.0.miuicamera
+    vendor.xiaomi.hardware.misys@3.0.miuicamera \
+    com.xiaomi.plugin.capbokeh \
+    com.xiaomi.plugin.ldc \
+    com.xiaomi.plugin.memcpy \
+    com.xiaomi.plugin.mibokeh \
+    com.xiaomi.plugin.morphohdr \
+    com.xiaomi.plugin.skinbeautifier \
+    com.xiaomi.plugin.superlowlight \
+    com.xiaomi.plugin.swflip \
+    libwa_dof
 
 # Device features
 PRODUCT_COPY_FILES += \
