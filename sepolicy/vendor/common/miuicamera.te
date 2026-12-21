@@ -1,6 +1,6 @@
 # Allow MiuiCamera to talk to MediaTek camera HAL, ISPHal, and BGS service
 hal_client_domain(priv_app, hal_mtk_bgs)
-allow priv_app hal_camera_service:service_manager find;
+typeattribute priv_app hal_camera_client;
 binder_use(priv_app)
 binder_call(priv_app, mtk_hal_camera)
 binder_call(mtk_hal_camera, priv_app)
@@ -10,7 +10,7 @@ allow priv_app mtk_hal_camera:memfd_file { read write getattr map };
 allow mtk_hal_camera priv_app:memfd_file { read write getattr map };
 
 hal_client_domain(platform_app, hal_mtk_bgs)
-allow platform_app hal_camera_service:service_manager find;
+typeattribute platform_app hal_camera_client;
 binder_use(platform_app)
 binder_call(platform_app, mtk_hal_camera)
 binder_call(mtk_hal_camera, platform_app)

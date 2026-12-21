@@ -1,6 +1,6 @@
 # Allow MiuiCamera (targetSdk <= 36) to talk to MediaTek camera HAL, ISPHal, and BGS service on Android 17+
 hal_client_domain(priv_app_36, hal_mtk_bgs)
-allow priv_app_36 hal_camera_service:service_manager find;
+typeattribute priv_app_36 hal_camera_client;
 binder_use(priv_app_36)
 binder_call(priv_app_36, mtk_hal_camera)
 binder_call(mtk_hal_camera, priv_app_36)
@@ -10,7 +10,7 @@ allow priv_app_36 mtk_hal_camera:memfd_file { read write getattr map };
 allow mtk_hal_camera priv_app_36:memfd_file { read write getattr map };
 
 hal_client_domain(platform_app_36, hal_mtk_bgs)
-allow platform_app_36 hal_camera_service:service_manager find;
+typeattribute platform_app_36 hal_camera_client;
 binder_use(platform_app_36)
 binder_call(platform_app_36, mtk_hal_camera)
 binder_call(mtk_hal_camera, platform_app_36)
